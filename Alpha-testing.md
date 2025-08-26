@@ -59,7 +59,9 @@ Severity markers (if you’re comfortable):
 
 Send feedback via:
 
-[Link to feedback form / GitHub issues / email / Discord, depending on your setup]
+- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues)
+- Google form
+- Discord
 
 ---
 
