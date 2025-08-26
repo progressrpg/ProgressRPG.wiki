@@ -25,11 +25,9 @@ This wiki is here to help contributors, testers, and community members navigate 
 
 We’re still in early development, so there are lots of ways to help:
 
-Developers – contribute code, bugfixes, or new features.
-
-Testers – try out the alpha build and share feedback.
-
-Designers / Writers – help refine the UI, UX, and lore.
+* Developers – contribute code and bugfixes.
+* Testers – try out the alpha build and share feedback.
+* Designers – help refine the UI and UX.
 
 See: [Getting Started](https://github.com/gaidheal1/ProgressRPG/wiki/Getting-started)
 
