@@ -30,24 +30,7 @@ Use Progress RPG as if you were just another player. Notice what’s fun, frustr
 * See if things sync properly
 * Look for weird behaviour
 
-## Step 3 – Feedback
-
-Please give feedback in one of these ways:
-
-* Quick notes: “When I did X, I expected Y but got Z.”
-* Screenshots / screen recordings: Especially for visual bugs.
-* Severity markers (if you’re comfortable):
-  * 🟢 Minor (small annoyance)
-  * 🟡 Medium (confusing or disruptive)
-  * 🔴 Major (blocks progress or breaks the game)
-
-Send feedback via:
-
-- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) (preferred)
-- [Discord](https://discord.gg/VbrR7Uur3C)
-- [Google form](https://forms.gle/5uiqnhnFGLh8ux2K9)
-
-## Step 4 – Keep in Mind
+## Step 3 – Keep in Mind
 
 * This is alpha: features are unfinished, and things will change.
 * Honesty matters more than politeness: Don’t worry about hurting feelings — every criticism is useful.
