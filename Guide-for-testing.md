@@ -1,4 +1,4 @@
-# 🌍 Where to Test: Production vs Staging
+## 🌍 Where to Test: Production vs Staging
 
 You’ll have access to two versions of Progress RPG.
 
