@@ -1,6 +1,7 @@
 ## 🏡 Home
 
 * [Home page](./)
+* [Getting started](./Getting-started)
 
 ## 🧭 Testing
 * [Guide for Testing](./Guide-for-testing)
