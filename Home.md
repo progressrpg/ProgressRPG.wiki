@@ -7,9 +7,9 @@ This wiki is here to help contributors, testers, and community members navigate 
 
 ## 📌 Quick Links
 
-- [Getting started](https://github.com/gaidheal1/ProgressRPG/wiki/Getting-started) – set up the project locally and start contributing.
+- [Getting started](./Getting-started) – set up the project locally and start contributing.
 
-- [Alpha Testing Guidance](https://github.com/gaidheal1/ProgressRPG/wiki/Alpha-testing) – how to join the alpha, report issues, and give feedback.
+- [General Guide for Testers](./Guide-for-testing) – where to test, report issues, and give feedback.
 
 ## 🧭 Project Overview
 
