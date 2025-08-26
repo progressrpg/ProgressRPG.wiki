@@ -13,7 +13,7 @@ This wiki is here to help contributors, testers, and community members navigate 
 
 ## 🧭 Project Overview
 
-* Goal: Build a productivity app that transforms everyday tasks into quests, activities, and progress inside a living RPG world.
+* Goal: Build a productivity app that helps you get things done by linking you to a living medieval world. See the world through your character's eyes!
 * Core Features (in development):
   * Timers for activities and quests.
   * A character that works alongside you and grows as you complete tasks.
