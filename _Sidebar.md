@@ -1,3 +1,7 @@
+## 🏡 Home
+
+* [Home page](./)
+
 ## 🧭 Testing
 * [Guide for Testing](./Guide-for-testing)
   * 🌍 Where to Test: Production vs Staging
