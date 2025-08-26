@@ -9,7 +9,7 @@ This wiki is here to help contributors, testers, and community members navigate 
 
 - [Getting started](./Getting-started) – set up the project locally and start contributing.
 
-- [Guide for Testing](./Guide-for-testing) – where to test, report issues, and give feedback.
+- [Guide for testing](./Guide-for-testing) – where to test, report issues, and give feedback.
 
 ## 🧭 Project Overview
 
