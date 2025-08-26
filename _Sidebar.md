@@ -5,7 +5,7 @@
 * [Getting started](./Getting-started)
 
 ## 🧭 Testing
-* [Guide for Testing](./Guide-for-testing)
+* [Guide for testing](./Guide-for-testing)
 * [Alpha Testing Guidance](./Alpha-testing)
 
 ## 📚 Reference
