@@ -31,6 +31,23 @@ You’ll have access to two versions of Progress RPG.
   * If Production works but Staging doesn’t → it’s likely a new bug.
   * If both are broken → it’s a bigger issue.
 
+## Feedback
+
+Please give feedback in one of these ways:
+
+* Quick notes: “When I did X, I expected Y but got Z.”
+* Screenshots / screen recordings: Especially for visual bugs.
+* Severity markers (if you’re comfortable):
+  * 🟢 Minor (small annoyance)
+  * 🟡 Medium (confusing or disruptive)
+  * 🔴 Major (blocks progress or breaks the game)
+
+Send feedback via:
+
+- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) (preferred)
+- [Discord](https://discord.gg/VbrR7Uur3C)
+- [Google form](https://forms.gle/5uiqnhnFGLh8ux2K9)
+
 ## 📝 Quick Glossary
 
 * Production (Prod): The main “real” app at app.progressrpg.com. Stable, permanent.
