@@ -4,7 +4,7 @@ Welcome, and thank you for helping test Progress RPG! 🎉
 
 This page explains the general testing guidance that applies to all testers — now and in future. Please read it first so you understand how to test, where to test (Production vs Staging), and how to give feedback.
 
-👉 If you are part of the current Alpha Testing group, please continue afterwards to Alpha Testing Guidance for specific instructions.
+👉 If you are part of the current Alpha Testing group, please continue afterwards to [Alpha Testing Guidance](./Alpha-testing) for specific instructions.
 
 ## 🌍 Where to Test: Production vs Staging
 
