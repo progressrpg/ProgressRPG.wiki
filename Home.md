@@ -1,58 +1,48 @@
-# 🧙‍♂️ Welcome to Progress RPG
+# Welcome to Progress RPG
 
-**Progress RPG** is a mediaevalfantasy-themed productivity app designed to help people stay focused, complete tasks, and build better habits.
+## 🏰 Progress RPG
 
-This project combines:
-- A Django backend (Python)
-- A React frontend (JavaScript)
+Progress RPG is a task timer with body-doubling in a fictional medieval setting.
+It’s designed for people with ADHD, procrastinators, and productivity enthusiasts who want to make work feel more like an adventure.
 
-## 🚀 Getting Started
+This wiki is here to help contributors, testers, and community members navigate the project.
 
-1. **Clone the repo**
-```
-bash
-git clone https://github.com/your-username/progress-rpg.git
-cd progress-rpg
-```
+## 📌 Quick Links
 
-2. **Install dependencies**
+- [Getting started](https://github.com/gaidheal1/ProgressRPG/wiki/Getting-started) – set up the project locally and start contributing.
 
-- Backend:
-```
-pip install -r requirements.txt
-```
+- [Alpha Testing Guidance](https://github.com/gaidheal1/ProgressRPG/wiki/Alpha-testing) – how to join the alpha, report issues, and give feedback.
 
-- Frontend:
-```
-cd frontend
-npm ci
-```
+## 🧭 Project Overview
 
-3. **Run the app**
+* Goal: Build a productivity app that transforms everyday tasks into quests, activities, and progress inside a living RPG world.
+* Core Features (in development):
+  * Timers for activities and quests.
+  * A character that grows as you complete tasks.
+  * A social body-doubling element (work alongside others).
+* Tech stack: Django (back end), React (front end), PostgreSQL, Redis, Heroku (staging/production).
 
-- Backend:
-```
-daphne -b 127.0.0.1 -p 8000 progress_rpg.asgi:application
-```
+## 👥 How to Get Involved
 
-- Frontend:
-```
-cd frontend
-npm run dev
-```
+We’re still in early development, so there are lots of ways to help:
 
-## 🧪 Running Tests
-```
-python manage.py test        # backend tests
-npm run test                 # frontend tests (e.g. Playwright)
-```
+Developers – contribute code, bugfixes, or new features.
 
-## 📦 Deployment
-The app deploys automatically to Heroku when changes are pushed to staging. Then Heroku pipeline is used to promote staging to production.
-See .github/workflows for CI/CD setup.
+Testers – try out the alpha build and share feedback.
 
-## 💬 Get Involved
-- Check the [Issues](https://github.com/gaidheal1/ProgressRPG/issues)
-- Join discussions
-- Submit a pull request
-Thanks for being here! ✨
+Designers / Writers – help refine the UI, UX, and lore.
+
+See: [Getting Started](https://github.com/gaidheal1/ProgressRPG/wiki/Getting-started)
+
+## 🚧 Current Status
+
+* ✅ Prototype built in HTML/CSS/JS.
+* ✅ Backend in Django + React front end in progress.
+* 🟡 Alpha testing underway (early feedback wanted!).
+* 🔜 Next milestone: functional onboarding flow and staging deployment.
+
+## 📬 Stay Connected
+
+* Discussions – use the GitHub Discussions tab.
+* Issues – bug reports and feature requests go here.
+* Mailing list – join to hear about releases and updates.
