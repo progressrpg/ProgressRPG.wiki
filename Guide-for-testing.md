@@ -1,4 +1,4 @@
-# Guide for Testing
+# Guide for testing
 
 Welcome, and thank you for helping test Progress RPG! 🎉
 
