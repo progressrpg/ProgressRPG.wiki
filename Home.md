@@ -1,7 +1,5 @@
 # Welcome to Progress RPG
 
-## 🏰 Progress RPG
-
 Progress RPG is a task timer with body-doubling in a fictional medieval setting.
 It’s designed for people with ADHD, procrastinators, and productivity enthusiasts who want to make work feel more like an adventure.
 
