@@ -18,8 +18,7 @@ This wiki is here to help contributors, testers, and community members navigate 
 * Goal: Build a productivity app that transforms everyday tasks into quests, activities, and progress inside a living RPG world.
 * Core Features (in development):
   * Timers for activities and quests.
-  * A character that grows as you complete tasks.
-  * A social body-doubling element (work alongside others).
+  * A character that works alongside you and grows as you complete tasks.
 * Tech stack: Django (back end), React (front end), PostgreSQL, Redis, Heroku (staging/production).
 
 ## 👥 How to Get Involved
