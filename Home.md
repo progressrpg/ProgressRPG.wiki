@@ -7,9 +7,8 @@ This wiki is here to help contributors, testers, and community members navigate 
 
 ## 📌 Quick Links
 
-- [Getting started](./Getting-started) – set up the project locally and start contributing.
-
 - [Guide for testing](./Guide-for-testing) – where to test, report issues, and give feedback.
+- [Getting started](./Getting-started) – set up the project locally and start contributing.
 
 ## 🧭 Project Overview
 
