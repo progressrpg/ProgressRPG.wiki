@@ -1,4 +1,4 @@
-# Progress RPG Wiki
+# 📖 Progress RPG Wiki
 ## 🏡 Home
 
 * [Home page](./)
