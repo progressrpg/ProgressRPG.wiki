@@ -34,9 +34,8 @@ See: [Getting Started](https://github.com/gaidheal1/ProgressRPG/wiki/Getting-sta
 ## 🚧 Current Status
 
 * ✅ Prototype built in HTML/CSS/JS.
-* ✅ Backend in Django + React front end in progress.
-* 🟡 Alpha testing underway (early feedback wanted!).
-* 🔜 Next milestone: functional onboarding flow and staging deployment.
+* ✅ Backend in Django + React front end.
+* 🟡 Next milestone: Alpha testing (early feedback wanted!).
 
 ## 📬 Stay Connected
 
