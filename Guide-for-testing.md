@@ -1,8 +1,10 @@
+# Guide for Testing (general)
+
 ## 🌍 Where to Test: Production vs Staging
 
 You’ll have access to two versions of Progress RPG.
 
-## Production (Prod)
+### Production (Prod)
 
 🔗 [app.progressrpg.com](https://app.progressrpg.com/)
 
@@ -10,7 +12,7 @@ You’ll have access to two versions of Progress RPG.
 * It’s the most stable and is what players will normally use.
 * Your account and data here are meant to be permanent.
 
-## Staging
+### Staging
 
 🔗 [staging.progressrpg.com](https://staging.progressrpg.com/)
 
@@ -21,7 +23,7 @@ You’ll have access to two versions of Progress RPG.
   * Please create a new account on staging, even if you already have one on production.
   * We may wipe or reset staging accounts/data at any time.
 
-## 🧭 When to Use Each
+### 🧭 When to Use Each
 
 * First test on Staging.
   * Try new features here.
@@ -30,6 +32,13 @@ You’ll have access to two versions of Progress RPG.
   * If something works differently, that’s useful information.
   * If Production works but Staging doesn’t → it’s likely a new bug.
   * If both are broken → it’s a bigger issue.
+
+### 📝 Quick Glossary
+
+* Production (Prod): The main “real” app at app.progressrpg.com. Stable, permanent.
+* Staging: The “testing playground” at staging.progressrpg.com. Experimental, may reset.
+* Feature: Something you can do in the app (e.g. onboarding, quest timer).
+* Bug: Something that doesn’t work as expected.
 
 ## Feedback
 
@@ -47,10 +56,3 @@ Send feedback via:
 - [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) (preferred)
 - [Discord](https://discord.gg/VbrR7Uur3C)
 - [Google form](https://forms.gle/5uiqnhnFGLh8ux2K9)
-
-## 📝 Quick Glossary
-
-* Production (Prod): The main “real” app at app.progressrpg.com. Stable, permanent.
-* Staging: The “testing playground” at staging.progressrpg.com. Experimental, may reset.
-* Feature: Something you can do in the app (e.g. onboarding, quest timer).
-* Bug: Something that doesn’t work as expected.
