@@ -59,7 +59,7 @@ Please give feedback in one of these ways:
 
 Send feedback via:
 
-- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) - sign up for a GitHub account and get credit for your contributions!
+- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) - once you sign up for a GitHub account you can get credited for your contributions!
 - [Discord](https://discord.gg/VbrR7Uur3C)
 - [Google form](https://forms.gle/5uiqnhnFGLh8ux2K9)
 
