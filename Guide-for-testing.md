@@ -8,15 +8,7 @@ This page explains the general testing guidance that applies to all testers — 
 
 ## 🌍 Where to Test: Production vs Staging
 
-You’ll have access to two versions of Progress RPG.
-
-### Production (Prod)
-
-🔗 [app.progressrpg.com](https://app.progressrpg.com/)
-
-* This is the main version of the app.
-* It’s the most stable and is what players will normally use.
-* Your account and data here are meant to be permanent.
+You’ll have access to two versions of Progress RPG:
 
 ### Staging
 
@@ -28,6 +20,14 @@ You’ll have access to two versions of Progress RPG.
 * Your staging account is separate from production.
   * Please create a new account on staging, even if you already have one on production.
   * We may wipe or reset staging accounts/data at any time.
+
+### Production (Prod)
+
+🔗 [app.progressrpg.com](https://app.progressrpg.com/)
+
+* This is the main version of the app.
+* It’s the most stable and is what players will normally use.
+* Your account and data here are meant to be permanent.
 
 ### 🧭 When to Use Each
 
