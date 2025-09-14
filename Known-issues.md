@@ -1,6 +1,6 @@
 _Last updated 14th September_
 
-This is a prettier version of the GitHub issues for this repository.
+This is a prettier version of the [Progress GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues). It is updated manually so do check that page too!
 
 ## Bugs
 - [Registration error for staging](https://github.com/gaidheal1/ProgressRPG/issues/129)
