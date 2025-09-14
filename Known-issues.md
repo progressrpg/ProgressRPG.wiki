@@ -18,5 +18,3 @@ This is a prettier version of the GitHub issues for this repository.
 
 ## Issues closed recently
 - [Special character in activity name shows ASCII code (?) once loaded from server](https://github.com/gaidheal1/ProgressRPG/issues/67)
-bug
-Something is not working as intended according to the design or expected behaviour
