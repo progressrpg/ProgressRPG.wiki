@@ -11,6 +11,7 @@ This is a prettier version of the [Progress GitHub issues](https://github.com/ga
 * ['Edit profile' page missing](https://github.com/gaidheal1/ProgressRPG/issues/131)
 * ['Show quests' button not disabled/hidden during active quest](https://github.com/gaidheal1/ProgressRPG/issues/128)
 * [Onboarding: character linking page needs description](https://github.com/gaidheal1/ProgressRPG/issues/135)
+* [UI: toast doesn't display on levelup](https://github.com/gaidheal1/ProgressRPG/issues/138)
 * [UI: inconsistent spacing on game page](https://github.com/gaidheal1/ProgressRPG/issues/136)
 * [Feature number displayed in banner is outdated](https://github.com/gaidheal1/ProgressRPG/issues/132)
 * [Player name allows all special characters](https://github.com/gaidheal1/ProgressRPG/issues/130)
