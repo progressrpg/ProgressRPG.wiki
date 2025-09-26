@@ -1,5 +1,8 @@
 ### Is it an app or website?
 Yes! It currently works in a browser, and mobile apps will be available in the future. The website responds to different screen sizes, so will appear differently based on whether you’re using your phone or your laptop.
+### How do I get involved with testing?
+Complete [this Google form](https://forms.gle/pHnUHjb8J9tAdzwq9). When the next space opens up, I'll be in touch! We're currently in Alpha testing, so if you select only 'Beta testing', you'll hear from me when that stage starts.
+
 ### I’m not very techy, can I still help with testing?
 Yes, absolutely! If someone non-techy gets lost or confused that means it’s not accessible for non-techy people who would otherwise benefit from using it. If your first thought on looking at the interface is “I don’t know what I’m supposed to do”, then I need to explain or design it better, or both.
 ### How can an alpha tester be most helpful?
