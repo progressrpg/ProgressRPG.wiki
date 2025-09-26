@@ -11,4 +11,4 @@
 ## 📚 Reference
 * [Known Issues](https://github.com/gaidheal1/ProgressRPG/issues)
 * [Releases](https://github.com/gaidheal1/ProgressRPG/releases)
-* FAQ (under construction)
+* [FAQ](./FAQ)
