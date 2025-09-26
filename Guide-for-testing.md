@@ -41,12 +41,14 @@ You’ll have access to two versions of Progress RPG:
 
 ### 📝 Quick Glossary
 
-* Production (Prod): The main “real” app at app.progressrpg.com. Stable, permanent.
-* Staging: The “testing playground” at staging.progressrpg.com. Experimental, may reset.
+* Production (Prod): The main “real” app at [app.progressrpg.com](https://app.progressrpg.com/). Stable, permanent.
+* Staging: The “testing playground” at [staging.progressrpg.com](https://staging.progressrpg.com/). Experimental, may reset.
 * Feature: Something you can do in the app (e.g. onboarding, quest timer).
 * Bug: Something that doesn’t work as expected.
 
 ## Feedback
+
+Check out the [GitHub project](https://github.com/users/gaidheal1/projects/7) for known issues and work in progress. 
 
 Please give feedback in one of these ways:
 
