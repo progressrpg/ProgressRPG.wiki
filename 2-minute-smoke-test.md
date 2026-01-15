@@ -1,5 +1,3 @@
-# 2-minute smoke test
-
 **Goal:** confirm the app basically works.
 
 - [ ] Open the app link  
