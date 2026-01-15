@@ -1,4 +1,4 @@
-# Progress RPG Alpha Test – Welcome & Guidance
+# Welcome & Guidance
 
 Thank you for helping test Progress RPG!
 This is an alpha test, which means you’ll almost certainly find rough edges, missing features, or things that don’t work quite right. That’s exactly what we need your help with.
