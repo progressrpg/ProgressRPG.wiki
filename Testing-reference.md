@@ -6,7 +6,7 @@ This page explains the general testing guidance that applies to all testers — 
 
 This page is reference info you can come back to later (Staging vs Production, definitions, and where to send feedback).
 
-👉 If you are part of the current Alpha Testing group, please continue afterwards to [Alpha Testing Guidance](./Alpha-testing) for specific instructions.
+👉 If you are part of the current Alpha Testing group, please continue afterwards to [[Alpha testing guidance]] for specific instructions.
 
 ## 🌍 Where to Test: Production vs Staging
 
