@@ -2,7 +2,7 @@ Welcome, and thank you for helping test Progress RPG! 🎉
 
 This page explains the general testing guidance that applies to all testers — now and in future. 
 
-✅ **Start here (recommended):** [[Progress RPG Testing Hub]]
+✅ **Start here (recommended):** [[Testing Hub]]
 
 This page is reference info you can come back to later (Staging vs Production, definitions, and where to send feedback).
 
@@ -47,6 +47,7 @@ You’ll have access to two versions of Progress RPG:
 * Staging: The “testing playground” at [staging.progressrpg.com](https://staging.progressrpg.com/). Experimental, may reset.
 * Feature: Something you can do in the app (e.g. onboarding, quest timer).
 * Bug: Something that doesn’t work as expected.
+* UI: User Interface: the game's text, buttons and shapes you interact with
 
 ## Feedback
 
