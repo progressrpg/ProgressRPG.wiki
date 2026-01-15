@@ -4,7 +4,7 @@ Progress RPG is a task timer with body-doubling in a fictional medieval setting.
 It’s designed for people with ADHD and procrastinators who want to make work feel like an adventure.
 
 ## ✅ I want to test the app
-➡️ [[Progress RPG Testing Hub]]  
+➡️ [[Testing Hub]]  
 (First impressions walkthrough + bug reporting)
 
 ## 🛠️ I want to contribute code
