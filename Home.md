@@ -1,4 +1,4 @@
-# Welcome to the GitHub wiki for Progress RPG
+Welcome to the GitHub wiki for Progress RPG!
 
 Progress RPG is a task timer with body-doubling in a fictional medieval setting.
 It’s designed for people with ADHD and procrastinators who want to make work feel like an adventure.
