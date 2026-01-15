@@ -10,5 +10,5 @@ It’s designed for people with ADHD and procrastinators who want to make work f
 ➡️ [[Setting up local development]] - Set up the project locally
 
 ## Quick links
-- [[Testing reference]] (Staging vs Production + feedback options)
+- [[Testing reference]]
 - [GitHub Issues (public backlog)](https://github.com/gaidheal1/ProgressRPG/issues)
