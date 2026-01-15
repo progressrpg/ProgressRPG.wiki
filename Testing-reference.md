@@ -50,24 +50,8 @@ You’ll have access to two versions of Progress RPG:
 * UI: User Interface: the game's text, buttons and shapes you interact with
 
 ## Feedback
-
-Check out the [GitHub project](https://github.com/users/gaidheal1/projects/7) for known issues and work in progress. 
-
-Please give feedback in one of these ways:
-
-* Quick notes: “When I did X, I expected Y but got Z.”
-* Screenshots / screen recordings: Especially for visual bugs.
-* Severity markers (if you’re comfortable):
-  * 🟢 Minor (small annoyance)
-  * 🟡 Medium (confusing or disruptive)
-  * 🔴 Major (blocks progress or breaks the game)
-
-Send feedback via:
-
-- [GitHub issues](https://github.com/gaidheal1/ProgressRPG/issues) - once you sign up for a GitHub account, you can get credited for your contributions!
-- [Discord](https://discord.gg/VbrR7Uur3C) - share experiences with other Discord inhabitants
-- [Google form](https://forms.gle/5uiqnhnFGLh8ux2K9) - no account needed
+Use [[Bug report]] to submit feedback.
 
 ## Read this next!
 
-> **\>>> [Alpha testing guidance](./Alpha-testing)**
+> **\>>> [[Alpha testing guidance]]**
