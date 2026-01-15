@@ -13,7 +13,7 @@ If you feel **stuck for ~15 seconds**, stop and report it as a blocker. Getting 
 
 ---
 ## 1) Setup (30 seconds)
-- [ ] Open the app link you were given  
+- [ ] Open the game link you were given  
 - [ ] Log in with the test account details you were given  
 
 **Quick question (1–2 sentences):**  
