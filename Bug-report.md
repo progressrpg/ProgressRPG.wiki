@@ -4,8 +4,6 @@ Before reporting, you *can* quickly check [Known issues](https://github.com/gaid
 ## ✅ **Fastest way (recommended)**  
 Fill in the Google Form (no account required): **[Report a bug / give feedback](https://forms.gle/Vg4gWg9RQ3psSaEm6)**
 
----
-
 ## Tips for a great bug report (30 seconds)
 If you can, include:
 - What you expected to happen
