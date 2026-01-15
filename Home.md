@@ -13,4 +13,4 @@ It’s designed for people with ADHD and procrastinators who want to make work f
 
 ## Quick links
 - [[Guide for testing]] (Staging vs Production + feedback options)
-- GitHub Issues (public backlog): https://github.com/gaidheal1/ProgressRPG/issues
+- [GitHub Issues (public backlog)](https://github.com/gaidheal1/ProgressRPG/issues)
