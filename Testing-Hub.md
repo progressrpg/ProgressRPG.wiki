@@ -2,7 +2,7 @@ Welcome! Thanks for testing.
 Pick **one** path - that's enough ;)
 
 ## Start here (recommended)
-- Start here: [[First impressions (10 min)]]
+- Start here: [First impressions (10 min)](https://forms.gle/VrpQp4RKg1hGCprT6)
 
 ## Pick activity by time
 - 2 minutes → [[2-minute smoke test]]
